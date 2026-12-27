@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Documentação — Ibex Linux</title>
-<meta name="description" content="Documentação do Ibex Linux: o projeto, a instalação, os aplicativos e o assistente ASAP.">
+<meta name="description" content="Documentação do Ibex Linux: instalador e ISO, Alpine Linux e Nix com Home Manager.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Ibex Linux">
 <meta property="og:title" content="Documentação — Ibex Linux">
-<meta property="og:description" content="Documentação do Ibex Linux: o projeto, a instalação, os aplicativos e o assistente ASAP.">
+<meta property="og:description" content="Documentação do Ibex Linux: instalador e ISO, Alpine Linux e Nix com Home Manager.">
 <meta property="og:image" content="https://ibex-linux.pages.dev/assets/og-preview.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f3f5f3">
@@ -46,23 +46,17 @@
 
 <main class="wrap page doc">
   <h1>Documentação</h1>
-  <p class="lead">Conheça o projeto: o que é o Ibex, como ele funciona e o que vem por aí. Esta página cresce junto com a distribuição.</p>
-
-  <h2>O que é a Ibex</h2>
-  <p>O Ibex Linux acompanha sempre a versão estável mais recente do Alpine Linux. A cada atualização de base, o projeto reconstrói e testa a imagem antes de adotá-la. O objetivo é levar essa base leve e estável para o desktop sem prender o projeto a um número de versão antigo.</p>
+  <p class="lead">Três frentes, separadas pra você achar rápido o que precisa: a ISO e o instalador do Ibex, a base Alpine Linux e o Nix com Home Manager (sem flakes).</p>
+  <div class="cartoes doc-grade">
+    <article><h3>Instalador e ISO</h3><p>A net ISO única, a escolha entre KDE Plasma e GNOME, as integrações opcionais e o passo a passo da instalação.</p><a href="doc-instalador.html">Ler a documentação do instalador →</a></article>
+    <article><h3>Alpine Linux</h3><p>A base do Ibex por completo: apk, repositórios, OpenRC, rede, usuários, atualização e solução de problemas.</p><a href="doc-alpine.html">Ler a documentação do Alpine →</a></article>
+    <article><h3>Nix + Home Manager</h3><p>Como declarar pacotes e configurações no Ibex com Home Manager, sem flakes: home.nix, canais, gerações e rollback.</p><a href="doc-nix.html">Ler a documentação do Nix →</a></article>
+  </div>
+  <h2>O que é o Ibex</h2>
+  <p>O Ibex Linux acompanha sempre a versão estável mais recente do Alpine Linux e leva essa base leve e estável para o desktop, com um instalador que deixa tudo funcionando — sem montar peça por peça.</p>
   <p><strong>Ibex Linux. Para todos, inclusive você.</strong></p>
-
-  <h2>Instalação</h2>
-  <p>A ISO e o instalador estão em desenvolvimento. A proposta atual prioriza KDE Plasma e GNOME. Áudio com PipeWire, rede com NetworkManager e Bluetooth fazem parte do trabalho de integração do sistema; quando a primeira versão for publicada, o passo a passo completo aparecerá aqui.</p>
-
-  <h2>Aplicativos</h2>
-  <p>Flatpak e Nix não são componentes padrão do Ibex. Durante a instalação, ofereceremos essas integrações opcionais de terceiros com compatibilidade validada para a versão estável do Ibex, e você decide se quer habilitá-las. A disponibilidade de aplicativos depende dessa integração e da rede.</p>
-
   <h2>O assistente ASAP</h2>
-  <p>O ASAP é o assistente do Ibex. Ele verifica o estado do sistema e te orienta nas pequenas coisas do dia a dia, como escolher integrações opcionais de terceiros durante a instalação, quando disponíveis. Ele não muda nada sozinho: quem manda é você.</p>
-
-  <h2>Desenvolvimento</h2>
-  <p>A ISO e as ferramentas estão em desenvolvimento, ainda sem lançamento público. O código da distribuição fica no GitHub, e as novidades aparecem na página de notícias e no changelog.</p>
+  <p>O ASAP é o assistente do Ibex. Ele verifica o estado do sistema e te orienta nas pequenas coisas do dia a dia. Ele não muda nada sozinho: quem manda é você.</p>
 </main>
 <footer>
   <div class="wrap">

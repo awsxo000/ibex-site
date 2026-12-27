@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Instalador e ISO — Ibex Linux</title>
+<meta name="description" content="A net ISO do Ibex Linux, as edições KDE Plasma e GNOME e as integrações opcionais.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ibex Linux">
+<meta property="og:title" content="Instalador e ISO — Ibex Linux">
+<meta property="og:description" content="A net ISO do Ibex Linux, as edições KDE Plasma e GNOME e as integrações opcionais.">
+<meta property="og:image" content="https://ibex-linux.pages.dev/assets/og-preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f3f5f3">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0d1412">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<script>document.documentElement.dataset.theme=localStorage.getItem("tema")||"light";</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="assets/logo-ibex.png" alt="" data-logo>Ibex Linux</a>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="noticias.html">Notícias</a>
+      <a href="documentacao.html" aria-current="page">Documentação</a>
+      <a href="changelog.html">Changelog</a>
+      <a href="wallpapers.html">Wallpapers</a>
+      <a href="download.html">Download</a>
+      <a href="https://github.com/awsxo000/ibex-linux">GitHub</a>
+      <select class="idioma" aria-label="Idioma / Language / Idioma" title="Idioma / Language / Idioma">
+        <option value="pt">PT</option>
+        <option value="en">EN</option>
+        <option value="es">ES</option>
+      </select>
+      <button class="tema" type="button" aria-label="Alternar tema" title="Alternar tema" aria-pressed="false"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></svg></button>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap page doc">
+  <p><a href="documentacao.html">← Documentação</a></p>
+  <h1>Instalador e ISO</h1>
+  <p class="lead">Uma única net ISO: você baixa um instalador leve e, durante a instalação, escolhe a edição e as integrações opcionais.</p>
+  <h2>Status</h2>
+  <p>A ISO está em <strong>Alpha</strong>, em desenvolvimento, ainda sem download público. Quando a primeira versão sair, ela aparece na página de <a href="download.html">Download</a> com checksum para verificação.</p>
+  <h2>As edições</h2>
+  <p>Na instalação você escolhe o desktop:</p>
+  <ul><li><strong>KDE Plasma</strong> — completo e personalizável, com a loja Discover.</li>
+  <li><strong>GNOME</strong> — simples e focado, limpo e direto.</li></ul>
+  <h2>Integrações opcionais</h2>
+  <p>Flatpak e Nix <strong>não</strong> são componentes padrão do Ibex. Durante a instalação, o instalador oferece essas integrações opcionais de terceiros, com compatibilidade validada para a versão estável do Ibex. Você decide se quer habilitá-las — veja <a href="doc-nix.html">Nix + Home Manager</a>.</p>
+  <h2>Antes de instalar</h2>
+  <ul><li>Faça backup dos seus arquivos. Instalar um sistema novo pode apagar o disco.</li>
+  <li>Tenha conexão de rede disponível: é uma net ISO, os pacotes vêm da internet.</li>
+  <li>Prepare um pendrive para gravar a imagem quando ela for publicada.</li></ul>
+  <h2>O que o instalador configura</h2>
+  <p>Desktop escolhido, áudio com PipeWire, rede com NetworkManager e Bluetooth — tudo funcionando ao final, sem montar peça por peça. Depois da instalação, o assistente ASAP verifica o sistema e te orienta no uso.</p>
+  <h2>Depois de instalar</h2>
+  <p>Atualize o sistema com <code>apk upgrade</code> (veja <a href="doc-alpine.html">Alpine Linux</a>) e, se habilitou o Nix, declare seus pacotes no Home Manager (veja <a href="doc-nix.html">Nix + Home Manager</a>).</p>
+</main>
+<footer>
+  <div class="wrap">
+    <img src="assets/logo-ibex.png" alt="" data-logo>
+    <span>Ibex Linux — acompanhando a base estável mais recente do Alpine Linux.</span>
+    <a href="https://github.com/awsxo000/ibex-linux">Código-fonte</a>
+  </div>
+</footer>
+<script>
+(function () {
+  var btn = document.querySelector(".tema");
+  function aplicar(tema) {
+    document.documentElement.dataset.theme = tema;
+    btn.setAttribute("aria-pressed", tema === "dark" ? "true" : "false");
+    localStorage.setItem("tema", tema);
+    btn.innerHTML = tema === "dark" ? '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>' : '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></svg>';
+    document.querySelectorAll("[data-logo]").forEach(function (img) {
+      img.src = tema === "dark" ? "assets/logo-ibex-escuro.png" : "assets/logo-ibex.png";
+    });
+  }
+  aplicar(document.documentElement.dataset.theme || "light");
+  btn.addEventListener("click", function () {
+    aplicar(document.documentElement.dataset.theme === "dark" ? "light" : "dark");
+  });
+})();
+</script>
+<script src="i18n.js"></script>
+</body>
+</html>
