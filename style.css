@@ -841,3 +841,16 @@ h1, h2, h3 { letter-spacing: -0.035em; }
 .doc pre { background: #0b1412; color: #d7e8e2; padding: 18px 20px; border-radius: 14px !important; overflow-x: auto; font-size: .92rem; line-height: 1.55; }
 .doc code { font-family: "Space Mono", monospace; }
 .doc p code, .doc li code { background: var(--brand-soft, #e3f2ee); padding: 1px 7px; border-radius: 6px !important; font-size: .92em; }
+
+/* Edições discretas */
+.edicoes-discreto { max-width: 760px; margin: 0 auto; padding: 34px 20px 6px; text-align: center; color: var(--muted); }
+.edicoes-discreto strong { color: var(--ink); }
+
+/* Correção Chromium: gradiente animado em texto fantasma */
+.hero .tagline {
+  background: none; -webkit-background-clip: initial; background-clip: initial;
+  color: var(--brand); animation: surgir .7s ease .16s both;
+}
+.gira { transition: opacity .3s ease; }
+.gira.entra { animation: gira-entra .35s ease; }
+@keyframes gira-entra { from { opacity: 0; } to { opacity: 1; } }
